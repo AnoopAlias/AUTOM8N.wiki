@@ -8,7 +8,7 @@ above shows rvm is setup correctly.
 
 Install RUBY using command as example below
 
-root@cpanel1 [~]# rvm install 2.1.4
+`root@cpanel1 [~]# rvm install 2.1.4`
 
 Register the Ruby backend using the command
 
