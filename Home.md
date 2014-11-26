@@ -34,6 +34,8 @@ eg:
 `/opt/nDeploy/scripts/update_profiles.py PHP 5678 "Magento configuration"`
 
 
+***
+
 [[ Setting up PHP ]]
 
 [[ Setting up RUBY ]]
