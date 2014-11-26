@@ -6,9 +6,9 @@ eg:
 
 `root@cpanel1 [~]# phpbrew install 5.5.19 +default +mysql +fpm`
 
-Once the required version or versions are installed; you must register all of them .
+Once the required version or versions are installed; you must register them with nDeploy.
 
-For eg to register php-5.5.19 ;I installed above I used the command
+For eg to register php-5.5.19 ;installed above I used the command
 
 `root@cpanel1 [~]# /opt/nDeploy/scripts/update_backend.py PHP php-5.5.19 /usr/local/phpbrew/php/php-5.5.19`
 
