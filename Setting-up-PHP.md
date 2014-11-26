@@ -1,21 +1,21 @@
 PHP must be setup using https://github.com/phpbrew/phpbrew
 
-You must add the fpm variant for the installation to work with nDeploy
+You must add the **fpm** variant for the installation to work with nDeploy
 
 eg:
 
-root@cpanel1 [~]# phpbrew install 5.5.19 +default +mysql **+fpm**
+`root@cpanel1 [~]# phpbrew install 5.5.19 +default +mysql +fpm`
 
 Once the required version or versions are installed; you must register all of them .
 
 For eg to register php-5.5.19 ;I installed above I used the command
 
-root@cpanel1 [~]# /opt/nDeploy/scripts/update_backend.py PHP php-5.5.19 /usr/local/phpbrew/php/php-5.5.19
+`root@cpanel1 [~]# /opt/nDeploy/scripts/update_backend.py PHP php-5.5.19 /usr/local/phpbrew/php/php-5.5.19`
 
 
 You do not need to manually start the php-fpm daemon. Use the startup script and nDeploy will start all registered backends for you
 
-root@cpanel1 [~]# /etc/init.d/ndeploy_backends restart
+`root@cpanel1 [~]# /etc/init.d/ndeploy_backends restart`
 
 
 ## Need Help?
