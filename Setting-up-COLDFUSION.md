@@ -30,7 +30,7 @@ Register the backend using the backend_name as **railo_resin** with type as PROX
 
 Note that the port in the above 2 methods can change according to the port setup in tomcat or resin .But the backend_name must be either railo_tomcat or railo_resin for nDeploy to correctly work.
 
-Also note that he application servers( tomcat/resin) must work as root or nobody .Resin defaults to user resin which must be changed to nobody.
+Also note that the application servers( tomcat/resin) must work as root or nobody .Resin defaults to user resin which must be changed to nobody.
 
 All webapps will run under the same user so CloudLinux etc may not be able to limit per user usage . 
 
