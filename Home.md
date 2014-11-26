@@ -49,5 +49,7 @@ eg:
 
 [[ caveats and tips ]]
 
+***
 
-nDeploy is licensed under GPL . 
+## Need Help?
+SysAlly.net provides paid installation of nDeploy and all its backends for USD 75/server which includes general support for upto 1 month from the date of availing of the service . Contact support@sysally.net .
