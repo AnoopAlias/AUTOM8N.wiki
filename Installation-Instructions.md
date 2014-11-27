@@ -10,7 +10,7 @@ Note that you must be **root** before doing this .Do not use sudo as this may in
 
 _**Do not start any daemons now; it will be done by the setup script below**_
 
-4. As root user run the following script `/opt/nDeploy/scripts/cpanel-nDeploy-setup.sh enable `
+4.As root user run the following script `/opt/nDeploy/scripts/cpanel-nDeploy-setup.sh enable `
 
 you can disable the plugin using the command `/opt/nDeploy/scripts/cpanel-nDeploy-setup.sh disable`  anytime 
 
