@@ -1,4 +1,4 @@
-nDeploy requires a cPanel installed server with a fairly newer version (preferably the latest release/stable version) of cPanel. 
+nDeploy requires cPanel 11.46+ and works with paper_lantern and x3 themes 
 
 1.Install EPEL repository from https://fedoraproject.org/wiki/EPEL .
 
