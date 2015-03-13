@@ -7,7 +7,7 @@ nDeploy requires cPanel 11.46+ and works with paper_lantern and x3 themes
 
 3.<pre> yum install nginx-nDeploy nDeploy </pre>
 
-4. If you wish to enable Phusion Passenger which is needed for Ruby/Python/Node support run
+**OPTIONAL** 4. If you wish to enable Phusion Passenger which is needed for Ruby/Python/Node support run
 <pre> /usr/nginx/scripts/nginx-passenger-setup.sh </pre>
 
 
