@@ -22,6 +22,8 @@ you can disable the plugin without uninstalling using the command anytime
 ***
 Plugin is now ready to use and shows up as <pre>nginX >> nDeploy </pre> under each cPanel account .There is no control under WHM .Each user panel has nginX web server selection control
 
+
+
 5.. Configure the different backends (PROXY ,PHP,RUBY,PYTHON,NODEJS,COLDFUSION) for providing the users with backend choices. Note that configuring different backends may require sysadmin expertise and some of the backends may need considerable resources like CPU/RAM etc to work correctly 
 
 Contact support@sysally.net for paid Installation or maintenance support 
