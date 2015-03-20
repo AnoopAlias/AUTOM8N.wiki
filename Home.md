@@ -1,5 +1,9 @@
 nDeploy [[Installation Instructions]]
 
+nDeploy [[ Upgrade instruction ]]
+
+nDeploy [[ Uninstall instructions ]]
+
 
 ***
 
