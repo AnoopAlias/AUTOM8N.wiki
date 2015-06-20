@@ -3,7 +3,7 @@ nDeploy requires cPanel 11.46+ and works with paper_lantern and x3 themes
 1.Install EPEL repository from https://fedoraproject.org/wiki/EPEL .
 <pre>rpm -ivh http://mirrors.isu.net.sa/pub/fedora/fedora-epel/6/i386/epel-release-6-8.noarch.rpm</pre>
 
-2.<pre>rpm -ivh http://rpm.piserve.com/nDeploy-release-centos-1.0-el6.noarch.rpm</pre>
+2.<pre>yum install http://rpm.piserve.com/nDeploy-release-centos-1.0-1.noarch.rpm</pre>
 
 3.<pre> yum --enablerepo=ndeploy install nginx-nDeploy nDeploy </pre>
 
